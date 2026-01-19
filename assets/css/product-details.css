@@ -1,0 +1,160 @@
+/* ================================
+   Product Details Card - Updated
+================================= */
+
+/* Card container */
+.pd-card {
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+/* Card inner box */
+.pd-card-inner {
+    display: flex;
+    max-width: 900px;
+    width: 100%;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pd-card-inner:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Left: Image column */
+.pd-image-wrap {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 15px;
+}
+
+.pd-image {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pd-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.12);
+}
+
+/* Right: Details column */
+.pd-info-wrap {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Title */
+.pd-title {
+    font-size: 26px;
+    font-weight: 600;
+    color: #800000; /* maroon */
+}
+
+/* Price */
+.pd-price {
+    font-size: 20px;
+    font-weight: 500;
+    color: #000;
+}
+
+/* Description */
+.pd-description {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.5;
+}
+
+/* Category & Stock - inline tags */
+.pd-category,
+.pd-stock {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 6px;
+    margin-right: 8px;       /* small gap between tags */
+    line-height: 1.4;
+    vertical-align: middle;
+}
+
+.pd-category {
+    color: #555;
+    background: #f0f0f0;
+}
+
+.pd-in-stock {
+    color: #0a7e07;
+    background: #e6f4ea;
+}
+
+.pd-out-stock {
+    color: #666;
+    background: #f0f0f0;
+}
+
+/* Cart button */
+.pd-cart-form {
+    margin-top: 15px;
+}
+
+.pd-cart-btn {
+    padding: 12px 25px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #fff;
+    background: #222;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: fit-content;
+}
+
+.pd-cart-btn:hover:not(:disabled) {
+    background: #444; 
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.pd-cart-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* Responsive: stack image and details on small screens */
+@media screen and (max-width: 750px) {
+    .pd-card-inner {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .pd-image-wrap {
+        padding-right: 0;
+    }
+
+    .pd-info-wrap {
+        text-align: center;
+    }
+
+    .pd-category,
+    .pd-stock {
+        margin-right: 5px;
+    }
+}

@@ -1,0 +1,39 @@
+/* Sleek, minimal "View Details" link */
+
+/* Main link */
+.view-link {
+    font-weight: 500;                     /* subtle weight, not too bold */
+    text-decoration: none;                /* no underline */
+    color: #800000;                       /* maroon base */
+    font-size: 16px;                      /* moderate size */
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;                             /* space between text and icon */
+    transition: color 0.3s ease, transform 0.3s ease;
+    position: relative;
+}
+
+/* Subtle hover effect for text */
+.view-link:hover {
+    color: #000000;                       /* turns black on hover */
+    transform: translateX(2px);           /* slight movement */
+}
+
+/* Arrow icon */
+.view-link .icon {
+    display: inline-block;
+    font-size: 18px;
+    color: #800000;                       /* same as text */
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Arrow animation on hover */
+.view-link:hover .icon {
+    transform: translateX(6px);           /* slides to right */
+    color: #ff0000;                       /* subtle red accent */
+}
+
+/* Optional subtle glow for eye-catching effect */
+.view-link {
+    text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}

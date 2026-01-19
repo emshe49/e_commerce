@@ -1,0 +1,128 @@
+/* =======================
+   SUCCESS POPUP
+======================= */
+.nova-popup-success {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #4CAF50;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+/* =======================
+   CHECKOUT STEPS
+======================= */
+.nova-checkout-steps {
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+    color: #555;
+}
+.nova-checkout-steps strong {
+    color: #7a0026;
+}
+
+/* =======================
+   CHECKOUT WRAPPER
+======================= */
+.nova-checkout-wrapper {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.nova-checkout-left, .nova-checkout-right {
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* =======================
+   SUMMARY ITEMS
+======================= */
+.nova-summary-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 10px 0;
+    font-size: 0.95rem;
+}
+
+.nova-summary-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+.nova-summary-total {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-top: 15px;
+}
+
+/* =======================
+   BOXES
+======================= */
+.nova-box, .nova-bank-box {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* =======================
+   PAYMENT OPTIONS
+======================= */
+.nova-payment-option {
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+}
+
+.nova-upload-box {
+    border: 2px dashed #ccc;
+    padding: 20px;
+    text-align: center;
+}
+
+/* =======================
+   BUTTONS
+======================= */
+.nova-btn-primary {
+    width: 100%;
+    background-color: #7a0026;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background 0.3s;
+}
+
+.nova-btn-primary:hover {
+    background-color: #5c001f;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media(max-width: 1024px) {
+    .nova-checkout-wrapper {
+        grid-template-columns: 1fr;
+    }
+    .nova-checkout-steps {
+        font-size: 0.9rem;
+    }
+}

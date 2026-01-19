@@ -1,0 +1,32 @@
+ERROR - 2025-12-30 07:43:11 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in E:\xampp\htdocs\E Commerce\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 E:\xampp\htdocs\E Commerce\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'E_Com', 3306, '', 0)
+#1 E:\xampp\htdocs\E Commerce\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 E:\xampp\htdocs\E Commerce\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 E:\xampp\htdocs\E Commerce\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 E:\xampp\htdocs\E Commerce\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 E:\xampp\htdocs\E Commerce\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 E:\xampp\htdocs\E Commerce\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 E:\xampp\htdocs\E Commerce\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 E:\xampp\htdocs\E Commerce\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 E:\xampp\htdocs\E Commerce\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 E:\xampp\htdocs\E Commerce\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 E:\xampp\htdocs\E Commerce\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 E:\xampp\htdocs\E Commerce\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in E:\xampp\htdocs\E Commerce\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 E:\xampp\htdocs\E Commerce\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 E:\xampp\htdocs\E Commerce\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 E:\xampp\htdocs\E Commerce\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 E:\xampp\htdocs\E Commerce\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 E:\xampp\htdocs\E Commerce\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 E:\xampp\htdocs\E Commerce\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 E:\xampp\htdocs\E Commerce\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 E:\xampp\htdocs\E Commerce\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 E:\xampp\htdocs\E Commerce\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 E:\xampp\htdocs\E Commerce\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 E:\xampp\htdocs\E Commerce\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 E:\xampp\htdocs\E Commerce\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}

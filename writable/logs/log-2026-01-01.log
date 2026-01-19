@@ -1,0 +1,704 @@
+ERROR - 2026-01-01 13:03:55 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'nova_db', 3306, '', 0)
+#1 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#5 E:\xampp\htdocs\e_commerce\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 E:\xampp\htdocs\e_commerce\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 E:\xampp\htdocs\e_commerce\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 E:\xampp\htdocs\e_commerce\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 E:\xampp\htdocs\e_commerce\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 E:\xampp\htdocs\e_commerce\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#11 E:\xampp\htdocs\e_commerce\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 E:\xampp\htdocs\e_commerce\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(1525): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(1545): CodeIgniter\Database\BaseConnection->listTables()
+#4 E:\xampp\htdocs\e_commerce\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 E:\xampp\htdocs\e_commerce\system\Database\MigrationRunner.php(162): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 E:\xampp\htdocs\e_commerce\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 E:\xampp\htdocs\e_commerce\system\CLI\Commands.php(74): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 E:\xampp\htdocs\e_commerce\system\CLI\Console.php(47): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 E:\xampp\htdocs\e_commerce\system\Boot.php(388): CodeIgniter\CLI\Console->run()
+#10 E:\xampp\htdocs\e_commerce\system\Boot.php(133): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#11 E:\xampp\htdocs\e_commerce\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#12 {main}
+DEBUG - 2026-01-01 13:09:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:09:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:10:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:10:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:10:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:10:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:10:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:11:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:13:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:29:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:30:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:30:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:32:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:32:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:32:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:34:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:35:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:41:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:41:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:42:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:51:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:51:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:51:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:53:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:53:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:53:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:53:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:53:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:53:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:53:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:55:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:55:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:55:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:55:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:55:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:55:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 13:56:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 14:11:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 14:13:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-01 14:13:12 --> mysqli_sql_exception: Table 'nova_db.orders' doesn't exist in E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`...', 0)
+#1 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`...')
+#2 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`...')
+#3 E:\xampp\htdocs\e_commerce\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`...', Array, false)
+#4 E:\xampp\htdocs\e_commerce\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\xampp\htdocs\e_commerce\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 E:\xampp\htdocs\e_commerce\app\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+#7 E:\xampp\htdocs\e_commerce\app\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+#8 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+#9 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+#10 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 E:\xampp\htdocs\e_commerce\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 E:\xampp\htdocs\e_commerce\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 E:\xampp\htdocs\e_commerce\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-01-01 14:13:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'nova_db.orders' doesn't exist
+[Method: GET, Route: admin/order]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 14:13:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'nova_db.orders' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 14:13:12 --> [Caused by] mysqli_sql_exception: Table 'nova_db.orders' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-01 14:13:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 14:40:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-01 14:40:05 --> mysqli_sql_exception: Table 'nova_db.orders' doesn't exist in E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`...', 0)
+#1 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`...')
+#2 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`...')
+#3 E:\xampp\htdocs\e_commerce\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`...', Array, false)
+#4 E:\xampp\htdocs\e_commerce\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\xampp\htdocs\e_commerce\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 E:\xampp\htdocs\e_commerce\app\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+#7 E:\xampp\htdocs\e_commerce\app\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+#8 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+#9 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+#10 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 E:\xampp\htdocs\e_commerce\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 E:\xampp\htdocs\e_commerce\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 E:\xampp\htdocs\e_commerce\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-01-01 14:40:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'nova_db.orders' doesn't exist
+[Method: GET, Route: admin/order]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 14:40:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'nova_db.orders' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 14:40:05 --> [Caused by] mysqli_sql_exception: Table 'nova_db.orders' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-01 14:49:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 14:50:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 14:50:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 14:50:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 14:50:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 14:50:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-01 14:50:15 --> mysqli_sql_exception: Table 'nova_db.orders' doesn't exist in E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`...', 0)
+#1 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`...')
+#2 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`...')
+#3 E:\xampp\htdocs\e_commerce\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`...', Array, false)
+#4 E:\xampp\htdocs\e_commerce\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\xampp\htdocs\e_commerce\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 E:\xampp\htdocs\e_commerce\app\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+#7 E:\xampp\htdocs\e_commerce\app\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+#8 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+#9 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+#10 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 E:\xampp\htdocs\e_commerce\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 E:\xampp\htdocs\e_commerce\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 E:\xampp\htdocs\e_commerce\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-01-01 14:50:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'nova_db.orders' doesn't exist
+[Method: GET, Route: admin/order]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 14:50:15 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'nova_db.orders' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 14:50:15 --> [Caused by] mysqli_sql_exception: Table 'nova_db.orders' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-01 15:00:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-01 15:00:06 --> mysqli_sql_exception: Unknown column 'users.username' in 'field list' in E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`...', 0)
+#1 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`...')
+#2 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`...')
+#3 E:\xampp\htdocs\e_commerce\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`...', Array, false)
+#4 E:\xampp\htdocs\e_commerce\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\xampp\htdocs\e_commerce\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 E:\xampp\htdocs\e_commerce\app\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+#7 E:\xampp\htdocs\e_commerce\app\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+#8 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+#9 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+#10 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 E:\xampp\htdocs\e_commerce\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 E:\xampp\htdocs\e_commerce\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 E:\xampp\htdocs\e_commerce\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-01-01 15:00:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users.username' in 'field list'
+[Method: GET, Route: admin/order]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 15:00:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users.username' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 15:00:06 --> [Caused by] mysqli_sql_exception: Unknown column 'users.username' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-01 15:00:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 15:00:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 15:00:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-01 15:00:19 --> mysqli_sql_exception: Unknown column 'users.username' in 'field list' in E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`...', 0)
+#1 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`...')
+#2 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`...')
+#3 E:\xampp\htdocs\e_commerce\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`...', Array, false)
+#4 E:\xampp\htdocs\e_commerce\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\xampp\htdocs\e_commerce\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 E:\xampp\htdocs\e_commerce\app\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+#7 E:\xampp\htdocs\e_commerce\app\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+#8 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+#9 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+#10 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 E:\xampp\htdocs\e_commerce\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 E:\xampp\htdocs\e_commerce\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 E:\xampp\htdocs\e_commerce\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-01-01 15:00:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users.username' in 'field list'
+[Method: GET, Route: admin/order]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 15:00:19 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users.username' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 15:00:19 --> [Caused by] mysqli_sql_exception: Unknown column 'users.username' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-01 15:01:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-01 15:01:11 --> mysqli_sql_exception: Unknown column 'users.username' in 'field list' in E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`...', 0)
+#1 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`...')
+#2 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`...')
+#3 E:\xampp\htdocs\e_commerce\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`...', Array, false)
+#4 E:\xampp\htdocs\e_commerce\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\xampp\htdocs\e_commerce\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 E:\xampp\htdocs\e_commerce\app\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+#7 E:\xampp\htdocs\e_commerce\app\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+#8 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+#9 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+#10 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 E:\xampp\htdocs\e_commerce\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 E:\xampp\htdocs\e_commerce\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 E:\xampp\htdocs\e_commerce\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-01-01 15:01:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users.username' in 'field list'
+[Method: GET, Route: admin/order]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 15:01:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users.username' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 15:01:11 --> [Caused by] mysqli_sql_exception: Unknown column 'users.username' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-01 15:01:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 15:01:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-01-01 15:01:17 --> mysqli_sql_exception: Unknown column 'users.username' in 'field list' in E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 E:\xampp\htdocs\e_commerce\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`...', 0)
+#1 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`...')
+#2 E:\xampp\htdocs\e_commerce\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`...')
+#3 E:\xampp\htdocs\e_commerce\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`...', Array, false)
+#4 E:\xampp\htdocs\e_commerce\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\xampp\htdocs\e_commerce\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 E:\xampp\htdocs\e_commerce\app\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+#7 E:\xampp\htdocs\e_commerce\app\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+#8 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+#9 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+#10 E:\xampp\htdocs\e_commerce\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 E:\xampp\htdocs\e_commerce\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 E:\xampp\htdocs\e_commerce\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 E:\xampp\htdocs\e_commerce\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 {main}
+CRITICAL - 2026-01-01 15:01:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users.username' in 'field list'
+[Method: GET, Route: admin/order]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 15:01:17 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'users.username' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-01-01 15:01:17 --> [Caused by] mysqli_sql_exception: Unknown column 'users.username' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `orders`.*, `users`.`username`
+FROM `orders`
+JOIN `users` ON `users`.`id` = `orders`.`user_id`
+ORDER BY `orders`.`id` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\OrderModel.php(24): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Admin\Order.php(20): App\Models\OrderModel->getOrdersWithUsers()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Order->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Order))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-01-01 15:03:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 15:03:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 15:03:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 15:03:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 15:04:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-01 15:05:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
